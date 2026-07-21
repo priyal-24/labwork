@@ -1,0 +1,1 @@
+Line 4: Python supports multiple modes of file handling.
