@@ -1,2 +1,1 @@
-This is w+ mode.
-Added using a+
+Python is a versatile programming language.
